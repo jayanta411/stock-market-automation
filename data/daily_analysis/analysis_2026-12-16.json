@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T04:53:11.690083",
+  "generated_at": "2026-12-16T20:03:45.061599",
   "total_analyzed": 105,
   "results": [
     {
-      "ticker": "TATASTEEL.NS",
+      "ticker": "PNB.NS",
       "error": "Insufficient data"
     },
     {
-      "ticker": "PNB.NS",
+      "ticker": "TATASTEEL.NS",
       "error": "Insufficient data"
     },
     {
@@ -15,7 +15,7 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "BHEL.NS",
+      "ticker": "SBIN.NS",
       "error": "Insufficient data"
     },
     {
@@ -23,39 +23,7 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "WIPRO.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "SBIN.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "KOTAKBANK.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "INFY.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "BANKBARODA.NS",
-      "error": "Insufficient data"
-    },
-    {
       "ticker": "GAIL.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "IOC.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "KALYANKJIL.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "ASHOKLEY.NS",
       "error": "Insufficient data"
     },
     {
@@ -63,11 +31,31 @@
       "error": "Insufficient data"
     },
     {
+      "ticker": "KOTAKBANK.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "BHEL.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "IOC.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "INFY.NS",
+      "error": "Insufficient data"
+    },
+    {
       "ticker": "RELIANCE.NS",
       "error": "Insufficient data"
     },
     {
-      "ticker": "IRFC.NS",
+      "ticker": "BANKBARODA.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "WIPRO.NS",
       "error": "Insufficient data"
     },
     {
@@ -75,19 +63,7 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "ICICIBANK.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "NMDC.NS",
-      "error": "Insufficient data"
-    },
-    {
       "ticker": "BEL.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "HINDALCO.NS",
       "error": "Insufficient data"
     },
     {
@@ -95,11 +71,59 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "TECHM.NS",
+      "ticker": "ASHOKLEY.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "NTPC.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "IRFC.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "NMDC.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "KALYANKJIL.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "HINDALCO.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "SUNPHARMA.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "AUBANK.NS",
       "error": "Insufficient data"
     },
     {
       "ticker": "BIOCON.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "BPCL.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "BAJFINANCE.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "TATAPOWER.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "TCS.NS",
       "error": "Insufficient data"
     },
     {
@@ -111,35 +135,7 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "AUBANK.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "BAJFINANCE.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "NTPC.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "TCS.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "IDBI.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "TATAPOWER.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "BPCL.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "MAXHEALTH.NS",
+      "ticker": "TECHM.NS",
       "error": "Insufficient data"
     },
     {
@@ -147,11 +143,11 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "HDFCLIFE.NS",
+      "ticker": "IDBI.NS",
       "error": "Insufficient data"
     },
     {
-      "ticker": "ICICIPRULI.NS",
+      "ticker": "MAXHEALTH.NS",
       "error": "Insufficient data"
     },
     {
@@ -159,11 +155,15 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "COFORGE.NS",
+      "ticker": "ASTERDM.NS",
       "error": "Insufficient data"
     },
     {
-      "ticker": "SUNPHARMA.NS",
+      "ticker": "MAPMYINDIA.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "HDFCLIFE.NS",
       "error": "Insufficient data"
     },
     {
@@ -171,7 +171,7 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "ASTERDM.NS",
+      "ticker": "NESTLEIND.NS",
       "error": "Insufficient data"
     },
     {
@@ -179,23 +179,27 @@
       "error": "Insufficient data"
     },
     {
+      "ticker": "FSL.NS",
+      "error": "Insufficient data"
+    },
+    {
       "ticker": "ADANIGREEN.NS",
       "error": "Insufficient data"
     },
     {
-      "ticker": "SIEMENS.NS",
+      "ticker": "COFORGE.NS",
       "error": "Insufficient data"
     },
     {
-      "ticker": "LODHA.NS",
+      "ticker": "CIPLA.NS",
       "error": "Insufficient data"
     },
     {
-      "ticker": "MPHASIS.NS",
+      "ticker": "GODREJCP.NS",
       "error": "Insufficient data"
     },
     {
-      "ticker": "FSL.NS",
+      "ticker": "DRREDDY.NS",
       "error": "Insufficient data"
     },
     {
@@ -203,7 +207,27 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "NESTLEIND.NS",
+      "ticker": "ICICIPRULI.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "LUPIN.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "LODHA.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "PIDILITIND.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "HINDUNILVR.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "MPHASIS.NS",
       "error": "Insufficient data"
     },
     {
@@ -211,7 +235,15 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "JINDALSTEL.NS",
+      "ticker": "AUROPHARMA.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "BAJAJFINSV.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "SIEMENS.NS",
       "error": "Insufficient data"
     },
     {
@@ -223,71 +255,7 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "HAL.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "DRREDDY.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "CIPLA.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "HINDUNILVR.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "AUROPHARMA.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "GRAPHITE.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "PIDILITIND.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "DIVISLAB.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "LUPIN.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "MARUTI.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "BAJAJFINSV.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "ABB.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "EICHERMOT.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "PERSISTENT.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "APOLLOHOSP.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "MANKIND.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "GICRE.NS",
+      "ticker": "JINDALSTEL.NS",
       "error": "Insufficient data"
     },
     {
@@ -295,23 +263,7 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "SUNTV.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "GODREJCP.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "GPIL.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "SBILIFE.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "MAPMYINDIA.NS",
+      "ticker": "DIVISLAB.NS",
       "error": "Insufficient data"
     },
     {
@@ -319,7 +271,31 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "IPCALAB.NS",
+      "ticker": "GPIL.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "HAL.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "SBILIFE.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "RAMCOCEM.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "ACC.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "ICICIGI.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "MANKIND.NS",
       "error": "Insufficient data"
     },
     {
@@ -331,7 +307,31 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "OBEROIRLTY.NS",
+      "ticker": "GRAPHITE.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "APOLLOHOSP.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "EICHERMOT.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "MARUTI.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "IPCALAB.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "PERSISTENT.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "GICRE.NS",
       "error": "Insufficient data"
     },
     {
@@ -339,35 +339,11 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "TORNTPOWER.NS",
+      "ticker": "SUNTV.NS",
       "error": "Insufficient data"
     },
     {
-      "ticker": "ICICIGI.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "ACC.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "ULTRACEMCO.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "RAMCOCEM.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "HEIDELBERG.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "THERMAX.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "LTTS.NS",
+      "ticker": "ABB.NS",
       "error": "Insufficient data"
     },
     {
@@ -375,11 +351,39 @@
       "error": "Insufficient data"
     },
     {
+      "ticker": "OBEROIRLTY.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "TORNTPOWER.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "ULTRACEMCO.NS",
+      "error": "Insufficient data"
+    },
+    {
       "ticker": "ALKEM.NS",
       "error": "Insufficient data"
     },
     {
+      "ticker": "HEIDELBERG.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "LTTS.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "THERMAX.NS",
+      "error": "Insufficient data"
+    },
+    {
       "ticker": "BOSCHLTD.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "SOBHA.NS",
       "error": "Insufficient data"
     },
     {
@@ -391,15 +395,7 @@
       "error": "Insufficient data"
     },
     {
-      "ticker": "SOBHA.NS",
-      "error": "Insufficient data"
-    },
-    {
       "ticker": "ESCORTS.NS",
-      "error": "Insufficient data"
-    },
-    {
-      "ticker": "PAGEIND.NS",
       "error": "Insufficient data"
     },
     {
@@ -408,6 +404,10 @@
     },
     {
       "ticker": "SHREECEM.NS",
+      "error": "Insufficient data"
+    },
+    {
+      "ticker": "PAGEIND.NS",
       "error": "Insufficient data"
     },
     {
